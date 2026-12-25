@@ -34,10 +34,10 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@automatons/parser": "^1.2.103",
+    "@automatons/parser": "^1.2.105",
     "@automatons/tools": "^2.2.72",
     "prettier": "^3.10.3",
-    "ts-morph": "^28.0.0"
+    "ts-morph": "^29.0.1"
   },
   "peerDependencies": {
     "openapi-automatons": "^2",
@@ -57,7 +57,7 @@
     "semantic-release": "^25.0.9",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "vite": "^8.4.5",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
